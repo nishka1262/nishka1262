@@ -1,21 +1,16 @@
 # Hi there
 
-I am Nishka Priya, an ECE student and currently working as a Product Manager on a project called Cryptixia.
-
+I am Nishka Priya, an ECE student.
 ---
 
 ## About Me
-
 - Learning and practicing Data Structures and Algorithms (DSA)
 - Proficient in C, C++, and Python (basics)
-- Familiar with Whimsical for planning and design
 - Interested in improving my skills in GitHub and team collaboration
 
 ---
 
 ## Current Work
-
-- Product Manager for Cryptixia
 - Learning Git and version control basics
 - Building projects to strengthen my coding skills
 
